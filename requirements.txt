@@ -1,8 +1,8 @@
-# Draf untuk backend (Tahap 2). Versi final dan uji instalasi dilakukan pada Tahap deployment.
 streamlit>=1.40
-torch>=2.2          # CPU cukup; GPU dipakai otomatis bila tersedia
-numpy>=1.26
-pandas>=2.1
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+numpy>=1.26,<3
+pandas>=2.1,<4
 scipy>=1.11
-scikit-learn==1.6.1 # WAJIB sama dengan versi saat scaler.pkl dibuat
+scikit-learn==1.6.1
 shap>=0.46
