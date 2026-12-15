@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.bak
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Mac
+.DS_Store
+
+# Testing and cache
+.pytest_cache/
+.mypy_cache/
+*.log
+
+# Secrets
+.env
+.streamlit/secrets.toml

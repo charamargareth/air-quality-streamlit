@@ -1,0 +1,33 @@
+{
+  "kolom": [
+    "pm_sepuluh",
+    "pm_duakomalima",
+    "sulfur_dioksida",
+    "karbon_monoksida",
+    "ozon",
+    "nitrogen_dioksida"
+  ],
+  "nama_kelas": [
+    "BAIK",
+    "SEDANG",
+    "TIDAK SEHAT"
+  ],
+  "ft_transformer": {
+    "d_token": 16,
+    "n_layers": 1
+  },
+  "cvae": {
+    "input_dim": 6,
+    "num_classes": 3,
+    "latent_dim": 8,
+    "hidden_dim": 64
+  },
+  "beta_terpilih": 0.25,
+  "prob_min_cf": 0.9,
+  "n_kandidat": 1000,
+  "ambang_nn_plausibility": 1.1293086220252717,
+  "batas_target": {
+    "0": 50,
+    "1": 100
+  }
+}
